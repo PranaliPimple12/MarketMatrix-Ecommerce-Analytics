@@ -8,11 +8,11 @@ An end-to-end e-commerce data analytics project focused on analyzing sales perfo
 
 ### 1. Business Sales Overview
 
-![Business Sales Overview](PowerBI_Dashboard/01_Business_Sales_Overview.png)
+![Business Sales Overview](PowerBI_Dashboard/01_Business_Sales_Overview.jpg)
 
 ### 2. Customer & Operational Performance Overview
 
-![Customer and Operational Performance Overview](PowerBI_Dashboard/02_Customer_Operational_Performance.png)
+![Customer and Operational Performance Overview](PowerBI_Dashboard/02_Customer_Operational_Performance.jpg)
 
 **Interactive Power BI Report:** [Open MarketMatrix Dashboard](PASTE_YOUR_POWER_BI_REPORT_LINK_HERE)
 
